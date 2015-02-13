@@ -1,6 +1,6 @@
 ## Swords
 ***
-## Dragon Slayer Sword
+### Dragon Slayer Sword
 Description: TBD  
 Recipe: TBD  
 ## Bows
