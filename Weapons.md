@@ -1,8 +1,13 @@
+## Swords
+***
+## Dragon Slayer Sword
+Description: TBD  
+Recipe: TBD  
 ## Bows
 ***
 ### Crossbow
-TBD Description  
-TBD Recipe
+Description: TBD  
+Recipe: TBD  
 ### Longbow
 Description: TBD  
 Recipe: TBD  
