@@ -1,8 +1,6 @@
 ### Charred Ground
-TBD Description  
-
-TBD Recipe
+Description: TBD  
+Recipe: TBD  
 ### Scorched Cobblestone
-TBD Description  
-
-TBD Recipe
+Description: TBD  
+Recipe: TBD  
