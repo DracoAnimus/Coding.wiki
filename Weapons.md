@@ -4,17 +4,20 @@
 TBD Description  
 TBD Recipe
 ### Longbow
-TBD Description  
-TBD Recipe
+Description: TBD  
+Recipe: TBD  
+<picture placeholder>
 ## Clubs
 ***
 TBD Description  
 ### Wooden Club
-TBD Description
-TBD Recipe
+Description: TBD  
+Recipe: TBD  
+<picture placeholder>
 ### Stone Club
-TBD Description  
-TBD Recipe
+Description: TBD  
+Recipe: TBD  
+<picture placeholder>
 ## Spears
 ***
 TBD
