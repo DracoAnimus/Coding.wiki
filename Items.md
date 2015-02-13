@@ -1,9 +1,9 @@
 ### Dragon Scales
-TBD Description  
-TBD Recipe
+Description: TBD  
+Recipe: TBD  
 ### Gold Coins
-TBD Description  
-TBD Recipe
+Description: TBD  
+Recipe: TBD  
 ### Skulls
-TBD Description  
-TBD Recipe
+Description: TBD  
+Recipe: TBD  
