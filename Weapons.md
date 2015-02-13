@@ -1,4 +1,5 @@
 ## Bows
+***
 ### Crossbow
 TBD Description  
 TBD Recipe
@@ -6,6 +7,7 @@ TBD Recipe
 TBD Description  
 TBD Recipe
 ## Clubs
+***
 TBD Description  
 ### Wooden Club
 TBD Description
@@ -14,6 +16,8 @@ TBD Recipe
 TBD Description  
 TBD Recipe
 ## Spears
+***
 TBD
 ## Maces
+***
 TBD
