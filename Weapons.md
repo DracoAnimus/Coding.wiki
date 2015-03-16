@@ -2,30 +2,23 @@
 ***
 ### Dragon Slayer Sword
 Description: TBD  
-Recipe: TBD  
+Recipe: None. Only used by NPC's. Currently only attainable in creative mode. 
 ## Bows
 ***
 ### Crossbow
 Description: TBD  
-Recipe: TBD  
+Recipe: None. Only used by NPC's. Currently only attainable in creative mode.   
 ### Longbow
 Description: TBD  
-Recipe: TBD  
-<picture placeholder>
-## Clubs
-***
-TBD Description  
-### Wooden Club
-Description: TBD  
-Recipe: TBD  
-<picture placeholder>
-### Stone Club
-Description: TBD  
-Recipe: TBD  
+Recipe: None. Only used by NPC's. Currently only attainable in creative mode.   
 <picture placeholder>
 ## Spears
 ***
-TBD
+###Spear
+Description: TBD
+Recipe: None. Only used by NPC's. Currently only attainable in creative mode. 
 ## Maces
 ***
-TBD
+###Mace
+Description: TBD
+Recipe: None. Only used by NPC's. Currently only attainable in creative mode.  
