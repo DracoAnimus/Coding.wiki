@@ -1,3 +1,3 @@
 ## Hoard Armor
 ***
-TBD, so helm, pants, boots, plate?
+FUTURE FEATURE: helm, pants, boots, plate
