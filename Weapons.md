@@ -9,7 +9,7 @@ Recipe: None. Only used by NPC's, but can be rarely found.
 ### Crossbow
 Description: FUTURE: Used by guards to defend village.  
 Recipe: None. Currently only attainable in creative mode.   
-![Long Bow](http://i.imgur.com/DmLD7CM.png)
+<picture placeholder>
 ### Longbow
 Description: FUTURE: Used by guards to defend village.  
 Recipe: None. Currently only attainable in creative mode.   
@@ -17,10 +17,12 @@ Recipe: None. Currently only attainable in creative mode.
 ## Spears
 ***
 ###Spear
-Description: TBD
-Recipe: None. Only used by NPC's. Currently only attainable in creative mode. 
+Description: Used by guards to defend villages.  
+Recipe: None. Guards will drop this occasionally when killed. 
+<picture placeholder>
 ## Maces
 ***
 ###Mace
-Description: TBD
-Recipe: None. Only used by NPC's. Currently only attainable in creative mode.  
+Description: Used by guards to defend villages.  
+Recipe: None. Guards will drop this occasionally when killed. 
+<picture placeholder>
