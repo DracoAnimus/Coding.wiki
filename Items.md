@@ -1,10 +1,8 @@
 ### Dragon Scales
 Description: FUTURE FEATURE - Will be dropped when a dragon is killed.  
-Recipe: Not craftable in game.  
+Recipe: None.  
 ![Dragon Scale](http://i.imgur.com/R5VjDJG.png)
-### Gold Coins
-Description: TBD  
-Recipe: TBD  
-### Skulls
-Description: TBD  
-Recipe: TBD  
+### Gold Coin
+Description: Collect from villages and killing village guards. Store in the hoard to increase your dragon powers!  
+Recipe: None.  
+![Gold Coin](http://i.imgur.com/3hG403u.png)
