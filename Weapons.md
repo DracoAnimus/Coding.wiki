@@ -9,7 +9,7 @@ Recipe: None. Only used by NPC's, but can be rarely found.
 ### Crossbow
 Description: FUTURE: Used by guards to defend village.  
 Recipe: None. Currently only attainable in creative mode.   
-![Long Bow](http://imgur.com/DmLD7CM)
+![Long Bow](http://i.imgur.com/DmLD7CM.png)
 ### Longbow
 Description: FUTURE: Used by guards to defend village.  
 Recipe: None. Currently only attainable in creative mode.   
