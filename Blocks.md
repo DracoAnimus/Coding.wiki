@@ -1,6 +1,7 @@
 ### Charred Ground
-Description: TBD  
-Recipe: TBD  
+Description: FUTURE FEATURE  
+Recipe: none   
 ### Scorched Cobblestone
-Description: TBD  
-Recipe: TBD  
+Description: FUTURE FEATURE  
+Recipe:   
+![](http://i.imgur.com/laoYX7Gl.jpg)
