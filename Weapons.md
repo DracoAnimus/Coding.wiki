@@ -1,16 +1,18 @@
 ## Swords
 ***
 ### Dragon Slayer Sword
-Description: TBD  
-Recipe: None. Only used by NPC's. Currently only attainable in creative mode. 
+Description: FUTURE: Will have increased damage against dragons.  
+Recipe: None. Only used by NPC's, but can be rarely found.  
+![Dragon Slayer Sword](http://i.imgur.com/UB0Jl8m.png)
 ## Bows
 ***
 ### Crossbow
-Description: TBD  
-Recipe: None. Only used by NPC's. Currently only attainable in creative mode.   
+Description: FUTURE: Used by guards to defend village.  
+Recipe: None. Currently only attainable in creative mode.   
+![Long Bow](http://imgur.com/DmLD7CM)
 ### Longbow
-Description: TBD  
-Recipe: None. Only used by NPC's. Currently only attainable in creative mode.   
+Description: FUTURE: Used by guards to defend village.  
+Recipe: None. Currently only attainable in creative mode.   
 <picture placeholder>
 ## Spears
 ***
