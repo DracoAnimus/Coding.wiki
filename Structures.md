@@ -9,8 +9,8 @@ Loot: You may find additional items in the chests in the village.
 ## Fixed location weapon structures
 ***
 ### Ballista
-Description: TBD
+Description: FUTURE  
 <Picture placeholder>
 ### Catapult
-Description: TBD
+Description: FUTURE  
 <Picture placeholder>
