@@ -13,4 +13,4 @@ Drops: When killed, drops gold coins and weapons.
 ### Wild Fire Dragon
 Description: A small reddish dragon that appears to be on fire. You may hear it just before it throws fireballs at you. It can fly and chase you while it attacks.   
 Where: Most biomes.   
-Drops: When killed, drops dragon scale.   
+Drops: When killed, drops [dragon scale](https://github.com/DracoAnimus/Coding/wiki/Items#dragon-scales).   
