@@ -1,6 +1,6 @@
 # Draco Animus Wiki
 ***
-Welcome to the DracoAnimus wiki! This is a work in progress, so feel free to contact us about anything that seems inaccurate or incomplete.
+Welcome to the DracoAnimus wiki! This is a work in progress, so feel free to contact us about anything that seems inaccurate or incomplete. You can see all the known issues or write an issue [here](https://github.com/DracoAnimus/Coding/issues).   
 ## What is Draco Animus?
 ***
 See the Minecraft forum for a description:
