@@ -8,3 +8,9 @@ Drops: When killed, drops gold coins and weapons.
 Description: Same as guards, but wears armor, so harder to kill.  
 Where: The savanna, desert, and cold tiaga biomes in villages.  
 Drops: When killed, drops gold coins and weapons.  
+## Other Hostile Mobs
+***
+### Wild Fire Dragon
+Description: A small reddish dragon that appears to be on fire. You may hear it just before it throws fireballs at you. It can fly and chase you while it attacks.   
+Where: Most biomes.   
+Drops: When killed, drops dragon scale.   
