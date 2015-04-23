@@ -8,7 +8,7 @@ Loot: Killing the Baron will give you TBD. There are also many chests in the cas
 ***
 You will notice that there are more villages than vanilla Minecraft. Also there are new types of villages in new biomes. 
 ### Basic Village  
-Description: Some villages have a tavern and a bakery. Look for additional loot in these new buildings. Villages have guards defending them with spears or other weapons.
+Description: Some villages have a tavern and a bakery. Look for additional loot in these new buildings. Villages have guards defending them with spears or other weapons.  
 Loot: You may find additional items in the chests in the village.  
 ### Town - coming soon
 Description: There is a new town biome that contains towns. This is a village with a guard tower added. It also has guards that shoot arrows.
