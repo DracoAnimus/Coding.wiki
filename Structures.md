@@ -1,6 +1,6 @@
 ## Buildings
 ***
-### Baron's Castle- coming soon  
+### Baron's Castle - coming soon  
 Description: Each castle has a single Baron. He is well protected by his guards and difficult to kill.  
 Loot: Killing the Baron will give you TBD. There are also many chests in the castle with loot!  
 
@@ -17,9 +17,9 @@ Description: Same as a town, but there is a castle with a Baron. Watch out, the 
 
 ## Fixed location weapon structures
 ***
-### Ballista
-Description: FUTURE  
+### Ballista - coming soon  
+Description: A ballista on top of a tower in the Town and City biomes (described above). The ballista fires spears at you when you get near.  
 <Picture placeholder>
-### Catapult
-Description: FUTURE  
+### Catapult - coming soon  
+Description: A catapult on top of a tower in the Town and City biomes (described above). The catapult throws rocks at you when you get near.  
 <Picture placeholder>
