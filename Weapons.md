@@ -4,6 +4,9 @@
 Description: FUTURE: Will have increased damage against dragons.  
 Recipe: None. Only used by NPC's, but can be rarely found.  
 ![Dragon Slayer Sword](http://i.imgur.com/UB0Jl8m.png)
+### Long Sword  
+Description: Sword carried by some village guards.  
+Recipe: None. Only used by NPC's, but can be rarely found.  
 ## Bows
 ***
 ### Crossbow
