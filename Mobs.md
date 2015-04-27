@@ -1,7 +1,7 @@
 ## Village Mobs
 ***
 ### Guards
-Description: Lives in villages. Will guard the village from the player. Uses the mace and spear as weapons.  
+Description: Lives in villages. Will guard the village from the player. Uses mace, battleaxe, longbow, crossbow, and spear as weapons. Which weapon depends on which biome they are in.  
 Where: All biomes with villages, except the ones where the Knights spawn.  
 Drops: When killed, drops [gold coins](https://github.com/DracoAnimus/Coding/wiki/Items#gold-coin) and [weapons](https://github.com/DracoAnimus/Coding/wiki/Weapons).  
 ### Knights
