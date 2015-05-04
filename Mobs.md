@@ -10,7 +10,7 @@ Where: The savanna, desert, and cold tiaga biomes in villages.
 Drops: When killed, drops [gold coins](https://github.com/DracoAnimus/Coding/wiki/Items#gold-coin) and [weapons](https://github.com/DracoAnimus/Coding/wiki/Weapons).  
 ### Baron   
 Description: Same as guards, but wears gold armor, so harder to kill. Has increased health. Carries a [Long Sword](https://github.com/DracoAnimus/Coding/wiki/Weapons#long-sword), which give him increased attack.   
-Where: The city biome in the [Castle](https://github.com/DracoAnimus/Coding/wiki/Structures#barons-castle---coming-soon).  
+Where: The city biome in the [Castle](https://github.com/DracoAnimus/Coding/wiki/Structures#barons-castle).  
 Drops: TBD.   
 ## Other Hostile Mobs
 ***
