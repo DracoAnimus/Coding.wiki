@@ -10,6 +10,8 @@ Loot: There are a few chests in the tower with loot!
 ## Villages
 ***
 You will notice that there are more villages than vanilla Minecraft. Also there are new types of villages in new biomes. 
+Here is a rare village in cold tiaga hills:
+![cold tiaga hills village](http://i.imgur.com/qdngF2Il.jpg)  
 ### Basic Village  
 Description: Some villages have a tavern and a bakery. Look for additional loot in these new buildings. Villages have guards defending them with spears or other weapons.  
 Loot: You may find additional items in the chests in the village.  
