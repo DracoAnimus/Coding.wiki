@@ -27,4 +27,4 @@ Description: A ballista on top of a tower in the Town and City biomes (described
 <Picture placeholder>
 ### Catapult
 Description: A catapult on top of a tower in the Town and City biomes (described above). The catapult throws rocks at you when you get near.  
-<Picture placeholder>
+[]!(http://i.imgur.com/L36tjGK.png)
