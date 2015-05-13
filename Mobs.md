@@ -11,7 +11,8 @@ Drops: When killed, drops [gold coins](https://github.com/DracoAnimus/Coding/wik
 ### Baron   
 Description: Same as guards, but wears gold armor, so harder to kill. Has increased health. Carries a [Long Sword](https://github.com/DracoAnimus/Coding/wiki/Weapons#long-sword), which give him increased attack.   
 Where: The city biome in the [Castle](https://github.com/DracoAnimus/Coding/wiki/Structures#barons-castle).  
-Drops: TBD.   
+Drops: TBD. 
+![](http://i.imgur.com/WtPaK8v.png)  
 ## Other Hostile Mobs
 ***
 ### Wild Fire Dragon
