@@ -6,6 +6,17 @@ There is just one dragon type at the moment. Each dragon type will have a differ
 * Increased Health - more hearts the higher the dragon level.   
 * Increased Attack - increases with the dragon level.   
 * Increased Speed - increases with the dragon level.   
+In addition to the above powers, each different dragon (see[WIP](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2331466-w-i-p-draco-animus-minecraft-through-a-dragons) page) will have some of the following powers. These powers are either present when you change to the dragon or can be applied with the Dragon Staff (FUTURE):
+* Fireball - shoots fireballs from the Dragon Staff
+* Exploding Fireballs - shoots fireballs from the Dragon Staff
+* Invisibility - invisible to enemies
+* Night Vision - see in the dark
+* Water Breathing - breath under water
+* Teleporting - teleport with an ender pearl thrown from the staff
+* Swiftness - move fast on the ground
+* Increased digging speed
+* Damage Boost - increased attack damage
+* Pushing - entities will be pushed away when within 1 block
 
 ## Leveling
 The level of the player as a dragon increases as they collect more coins in the [hoard](https://github.com/DracoAnimus/Coding/wiki/Blocks#hoard). The picture below shows how many coins for each level, up to the maximum of level 10. For every level the player gets an extra heart:
