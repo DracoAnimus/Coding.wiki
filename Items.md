@@ -5,4 +5,10 @@ Recipe: None.
 ### Gold Coin
 Description: Collect from villages and killing village guards. Store in the [hoard](https://github.com/DracoAnimus/Coding/wiki/Blocks#hoard) to increase your [dragon powers](https://github.com/DracoAnimus/Coding/wiki/Player-Dragon#dragon-powers)!  
 Recipe: None.  
-![Gold Coin](http://i.imgur.com/3hG403u.png)
+![Gold Coin](http://i.imgur.com/3hG403u.png)   
+### Dragon Egg - FUTURE FEATURE
+Description: You will find these in various locations, similar to how you would find a pumpkin (but only one by itself in this case). There are different types for each dragon type.   
+Recipe: None, except the Silver Dragon egg, that you can craft from an egg and a villager heart.   
+### Villager Heart  - FUTURE FEATURE
+Description: Drops when you kill a villager. This is a food that all dragons can eat.  
+Recipe: None.  
