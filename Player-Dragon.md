@@ -19,6 +19,13 @@ In addition to the above powers, each different dragon (see [WIP](http://www.min
 * Damage Boost - increased attack damage
 * Pushing - entities will be pushed away when within 1 block
 
+## Dragon Food - FUTURE FEATURE
+All dragons can eat the villager hearts that drop when a villager is killed. In addition to that, each dragon type has at least one other food that they can eat. These are listed below:   
+* Gold Dragon - rotten flesh.   
+* Silver Dragon - rotten flesh.   
+* Skeleton Dragon - rotten flesh.   
+* Water Dragon - fish and squid.   
+
 ## Leveling
 The level of the player as a dragon increases as they collect more coins in the [hoard](https://github.com/DracoAnimus/Coding/wiki/Blocks#hoard). The picture below shows how many coins for each level, up to the maximum of level 10. For every level the player gets an extra heart:
 ![Coins to reach maximum level](https://dl.dropboxusercontent.com/u/77721781/2015-03-17_20.08.32.png)
