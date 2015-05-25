@@ -7,7 +7,7 @@ Recipe: None. Only used by NPC's, but can be rarely found.
 ### Long Sword  
 Description: Sword carried by some village guards.  
 Recipe: None. Only used by NPC's, but can be rarely found.  
-### Magic Staff - FUTURE   
+### Dragon Staff - FUTURE   
 Description: Used by the player to apply magic powers only available as a dragon.  
 Recipe: None. You must find or craft a dragon egg and place it in the [hoard](https://github.com/DracoAnimus/Coding/wiki/Blocks#hoard). When you close the hoard, the staff will appear.   
 ## Bows
