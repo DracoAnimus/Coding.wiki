@@ -12,13 +12,17 @@ In addition to the above powers, each different dragon (see [WIP](http://www.min
 * Exploding Fireballs - shoots fireballs from the Dragon Staff   
 * Fireball - shoots fireballs from the Dragon Staff   
 * Fire Breathing - flames are thrown towards the target, which then catches fire   
+* Golden Eye - detects the location of gold coins (staff flashes when pointed in their direction)
+* Healing - uses regeneration to heal the player dragon
+* Increased digging speed - breaks blocks faster
 * Invisibility - invisible to enemies
 * Night Vision - see in the dark
 * Pushing - entities will be pushed away when within 1 block
+* Sound Wave - a blast of sound kills entities in its path
 * Swiftness - move fast on the ground
 * Teleporting - teleport with an ender pearl thrown from the staff
-* Increased digging speed
 * Water Breathing - breath under water
+* Wither effect - poisons and kills entities   
 
 ## Dragon Food - FUTURE FEATURE
 All dragons can eat the [villager hearts](https://github.com/DracoAnimus/Coding/wiki/Items#villager-heart----future-feature) that drop when a villager is killed. In addition to that, each dragon type has at least one other food that they can eat. These are listed below:   
