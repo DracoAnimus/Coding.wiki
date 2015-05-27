@@ -8,16 +8,17 @@ There is just one dragon type at the moment. Each dragon type will have a differ
 * Increased Speed - increases with the dragon level.   
    
 In addition to the above powers, each different dragon (see [WIP](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2331466-w-i-p-draco-animus-minecraft-through-a-dragons) page) will have some of the following powers. These powers are either present when you change to the dragon or can be applied with the [Dragon Staff](https://github.com/DracoAnimus/Coding/wiki/Weapons#dragon-staff---future) (FUTURE):   
-* Fireball - shoots fireballs from the Dragon Staff
-* Exploding Fireballs - shoots fireballs from the Dragon Staff
+* Damage Boost - increased attack damage   
+* Exploding Fireballs - shoots fireballs from the Dragon Staff   
+* Fireball - shoots fireballs from the Dragon Staff   
+* Fire Breathing - flames are thrown towards the target, which then catches fire   
 * Invisibility - invisible to enemies
 * Night Vision - see in the dark
-* Water Breathing - breath under water
-* Teleporting - teleport with an ender pearl thrown from the staff
-* Swiftness - move fast on the ground
-* Increased digging speed
-* Damage Boost - increased attack damage
 * Pushing - entities will be pushed away when within 1 block
+* Swiftness - move fast on the ground
+* Teleporting - teleport with an ender pearl thrown from the staff
+* Increased digging speed
+* Water Breathing - breath under water
 
 ## Dragon Food - FUTURE FEATURE
 All dragons can eat the [villager hearts](https://github.com/DracoAnimus/Coding/wiki/Items#villager-heart----future-feature) that drop when a villager is killed. In addition to that, each dragon type has at least one other food that they can eat. These are listed below:   
