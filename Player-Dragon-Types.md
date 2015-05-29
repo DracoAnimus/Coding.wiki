@@ -15,8 +15,8 @@ Abilities: You can inflict entities with the Wither Effect.
 Egg location: Swamps.   
 
 ## Water Dragon -  Aqua Draco
-Description: You breath and swim very fast underwater, walk very slow on land. You push your enemies away when they get too close. You can spit boiling water to kill nearby mobs.   
-Abilities: .   
+Description: You breath and swim very fast underwater, walk very slow on land.    
+Abilities: You push your enemies away when they get too close. You can spit boiling water to kill nearby mobs.   
 Egg location: Oceans and rivers.   
 
 ## Gold Dragon -  Aurum Draco
@@ -33,4 +33,3 @@ Egg location: Jungles.
 Description: FUTURE.   
 Abilities: FUTURE.   
 Egg location: FUTURE.   
-
