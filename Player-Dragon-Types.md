@@ -6,7 +6,7 @@ Each dragon type has a corresponding staff as described [here](https://github.co
 
 Each dragon type can eat Villager Hearts and at least on other food listed below. If you are a dragon and eat other foods, you will be poisoned. Although you can cure the poison by eating a Villager Heart.
 
-## Silver Dragon - Argentum Draco
+## Silver Dragon - Draco Argentum
 Description: You are big and silver. You can start out as this dragon by default, if you set this in the configuration.   
 Abilities: You can throw fireballs from the staff.   
 Food: TBD.   
@@ -15,19 +15,19 @@ Egg location: Crafted from a villager heart and skull.
 FUTURE DRAGONS BELOW:
 ***
 
-## Earth Dragon - Terra Draco
+## Earth Dragon - Draco Terra
 Description: Big and look like earth and rock.   
 Abilities: Sound Wave - you blast your enemies back and kill them.   
 Foods: Vegetables.   
 Egg location: Jungles.   
 
-## Fire Dragon - Ignis Draco
+## Fire Dragon - Draco Ignis
 Description: On fire, except in the rain.   
 Abilities: Fire breathing. You are fast, but you can't fly, instead you can jump higher than normal. You need to avoid the rain, which damages you. When not raining, you slowly heal from any damage you receive.   
 Foods: TBD.   
 Egg location: Desert.   
 
-## Gold Dragon -  Aurum Draco
+## Gold Dragon -  Draco Aurum
 Description: You are big and gold. You are the most powerful of all the dragons in a close fight.   
 Abilities: Increased meele attack. GoldenEye - finds chests with gold coins in them.    
 Foods: TBD.   
@@ -45,7 +45,7 @@ Abilities: You can inflict entities with the Wither Effect.
 Food: Villager Skulls.   
 Egg location: Swamps.   
 
-## Water Dragon -  Aqua Draco
+## Water Dragon -  Draco Aqua
 Description: You breath and swim very fast underwater, but walk very slow on land.    
 Abilities: You push your enemies away when they get too close. You can spit boiling water to kill nearby mobs.   
 Food: Fish and Squid. You change lava into obsidian.   
