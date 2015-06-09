@@ -24,7 +24,7 @@ Egg location: Jungles.
 ## Fire Dragon - Draco Ignis
 Description: On fire, except in the rain.   
 Abilities: Fire breathing. You are fast, but you can't fly, instead you can jump higher than normal. You need to avoid the rain, which damages you. When not raining, you slowly heal from any damage you receive.   
-Foods: TBD.   
+Foods: Cooked or raw chicken.   
 Egg location: Desert.   
 
 ## Gold Dragon -  Draco Aurum
