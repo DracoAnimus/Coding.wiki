@@ -15,6 +15,12 @@ Egg location: Crafted from a villager heart and skull.
 FUTURE DRAGONS BELOW:
 ***
 
+## Eagle Dragon - Draco Aquila
+Description: You have sharp claws that you pick up and drop mobs with.    
+Abilities: You dive faster than normal. You have a sound wave that can kill mobs and damage nearby blocks.   
+Foods: Pork & Beef.   
+Egg location: Extreme Hills.   
+
 ## Earth Dragon - Draco Terra
 Description: Big and look like earth and rock.   
 Abilities: Sound Wave - you blast your enemies back and kill them.   
@@ -51,7 +57,7 @@ Abilities: You push your enemies away when they get too close. You can spit boil
 Food: Fish and Squid.    
 Egg location: Oceans and rivers.   
 
-## FUTURE Dragon - FUTURE Draco
+## FUTURE Dragon - Draco FUTURE 
 Description: FUTURE.   
 Abilities: FUTURE.   
 Foods: FUTURE.   
