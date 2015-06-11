@@ -47,8 +47,8 @@ Egg location: Swamps.
 
 ## Water Dragon -  Draco Aqua
 Description: You breath and swim very fast underwater, but walk very slow on land.    
-Abilities: You push your enemies away when they get too close. You can spit boiling water to kill nearby mobs.   
-Food: Fish and Squid. You change lava into obsidian.   
+Abilities: You push your enemies away when they get too close. You can spit boiling water to kill nearby mobs. You can change lava into obsidian.   
+Food: Fish and Squid.    
 Egg location: Oceans and rivers.   
 
 ## FUTURE Dragon - FUTURE Draco
