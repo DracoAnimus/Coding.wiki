@@ -17,7 +17,7 @@ FUTURE DRAGONS BELOW:
 
 ## Eagle Dragon - Draco Aquila
 Description: You have sharp claws that you pick up and drop mobs with.    
-Abilities: You dive faster than normal. You have a sound wave that can kill mobs and damage nearby blocks.   
+Abilities: You fly faster than normal. You have a sound wave that destroy nearby blocks.   
 Foods: Pork & Beef.   
 Egg location: Extreme Hills.   
 
