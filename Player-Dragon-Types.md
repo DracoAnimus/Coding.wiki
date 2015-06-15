@@ -17,13 +17,13 @@ FUTURE DRAGONS BELOW:
 
 ## Eagle Dragon - Draco Aquila
 Description: You have sharp claws that you pick up and drop mobs with.    
-Abilities: You fly faster than normal. You have a sound wave that destroy nearby blocks.   
+Abilities: You fly faster than normal. You have a sound wave that kills nearby mobs.   
 Foods: Pork & Beef.   
 Egg location: Extreme Hills.   
 
 ## Earth Dragon - Draco Terra
 Description: Big and look like earth and rock.   
-Abilities: Sound Wave - you blast your enemies back and kill them.   
+Abilities: Sound Wave - you have a sound wave that destroys nearby blocks.   
 Foods: Vegetables.   
 Egg location: Jungles.   
 
