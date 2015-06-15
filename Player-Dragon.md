@@ -37,7 +37,7 @@ All dragons can eat the [villager hearts](https://github.com/DracoAnimus/Coding/
 * Gold Dragon - rotten flesh.   
 * Night Dragon - beef.  
 * Silver Dragon - rotten flesh.   
-* Skeleton Dragon - rotten flesh.   
+* Skeleton Dragon - villager skulls.   
 * Water Dragon - fish and squid.   
 
 If you are a dragon and you eat any food not in the above list, you will get a poison effect, just as if you had eaten a poison potato!
