@@ -16,11 +16,16 @@ In addition to the above powers, each [different dragon](https://github.com/Drac
 * Healing - uses regeneration to heal the player dragon
 * Increased digging speed - breaks blocks faster
 * Invisibility - invisible to enemies
+* Locate Strongholds - finds chests in stronghold with a villager skull in them
 * Night Vision - see in the dark
+* Pick up mobs - right click and hold to pick up a mob, release to drop it to its death :)
+* Poison - poison effect from a distance with the staff
 * Pushing - entities will be pushed away when within 1 block
-* Sound Wave - a blast of sound kills entities in its path
+* Sound Wave - Two versions, one has a blast of sound that kills mobs in its path, the other destroys blocks
+* Spit Boiling water - kills mobs with boiling water, only the water dragon, which must be in the water for this to work
 * Swiftness - move fast on the ground
 * Teleporting - teleport with an ender pearl thrown from the staff
+* Teleport through walls - right click with the staff to teleport up to 30 feet in that direction
 * Water Breathing - breath under water
 * Wither effect - poisons and kills entities   
 
