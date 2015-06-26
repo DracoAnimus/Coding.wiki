@@ -41,14 +41,14 @@ Foods: Rotten Flesh.
 Egg location: In chests in the Baron's castle.   
 
 ## Night Dragon - Draco Tenebrosus
-Description: Black as the night. At night, you are very hard to see due to your natural color and you can teleport short distances, even through solid rock. In the daylight you are slow and clumsy.   
+Description: Black as the night. At night, you turn invisible and you can teleport short distances, even through solid rock. In the daylight you are slow and clumsy.   
 Abilities: Night vision and teleportation.   
 Foods: Beef.   
 Egg location: Roofed forest.   
 
 ## Skeleton Dragon - Draco Mortem
 Description: The Death Dragon.   
-Abilities: You can inflict entities with the Wither Effect and can turn invisible.   
+Abilities: You can inflict entities with the Wither Effect and can turn invisible and regenerate health.   
 Food: Villager Skulls.   
 Egg location: Swamps.   
 
