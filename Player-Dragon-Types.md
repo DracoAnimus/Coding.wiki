@@ -37,7 +37,7 @@ Egg location: Desert.
 
 ## Gold Dragon -  Draco Aurum
 Description: You are big and gold. You are the most powerful of all the dragons in a close fight.   
-Abilities: Increased meele attack. GoldenEye - finds chests with gold coins in them.    
+Abilities: Increased meele attack and explosive fireballs. GoldenEye - finds chests with gold coins in them.    
 Foods: Rotten Flesh.   
 Egg location: In chests in the Baron's castle.   
 
