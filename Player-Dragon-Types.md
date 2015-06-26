@@ -11,6 +11,7 @@ Description: You are big and silver. You can start out as this dragon by default
 Abilities: You can throw fireballs from the staff.   
 Food: TBD.   
 Egg location: Crafted from a villager heart and skull.
+
 In the Future: You are immune to poison and can deal poison damage and teleport.     
 
 FUTURE DRAGONS BELOW:
