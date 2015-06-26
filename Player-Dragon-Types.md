@@ -10,20 +10,21 @@ Each dragon type can eat Villager Hearts and at least on other food listed below
 Description: You are big and silver. You can start out as this dragon by default, if you set this in the configuration.   
 Abilities: You can throw fireballs from the staff.   
 Food: TBD.   
-Egg location: Crafted from a villager heart and skull.   
+Egg location: Crafted from a villager heart and skull.
+In the Future: You are immune to poison and can deal poison damage and teleport.     
 
 FUTURE DRAGONS BELOW:
 ***
 
 ## Eagle Dragon - Draco Aquila
 Description: You have sharp claws that you pick up and drop mobs with.    
-Abilities: You fly faster than normal. You have a sound wave that kills nearby mobs.   
+Abilities: You fly faster than normal. You have a sound wave that kills nearby mobs. You fly slower in rain and water and can't walk fast.   
 Foods: Pork & Beef.   
 Egg location: Extreme Hills.   
 
 ## Earth Dragon - Draco Terra
 Description: Big and look like earth and rock.   
-Abilities: Sound Wave - you have a sound wave that destroys nearby blocks.   
+Abilities: Sound Wave - you have a sound wave that destroys nearby blocks and you can spit dust.  
 Foods: Vegetables.   
 Egg location: Jungles.   
 
@@ -36,24 +37,24 @@ Egg location: Desert.
 ## Gold Dragon -  Draco Aurum
 Description: You are big and gold. You are the most powerful of all the dragons in a close fight.   
 Abilities: Increased meele attack. GoldenEye - finds chests with gold coins in them.    
-Foods: TBD.   
+Foods: Rotten Flesh.   
 Egg location: In chests in the Baron's castle.   
 
 ## Night Dragon - Draco Tenebrosus
-Description: Black as the night. At night, you are very hard to see and you can teleport short distances, even through solid rock. In the daylight you are slow and clumsy.   
+Description: Black as the night. At night, you are very hard to see due to your natural color and you can teleport short distances, even through solid rock. In the daylight you are slow and clumsy.   
 Abilities: Night vision and teleportation.   
 Foods: Beef.   
 Egg location: Roofed forest.   
 
 ## Skeleton Dragon - Draco Mortem
 Description: The Death Dragon.   
-Abilities: You can inflict entities with the Wither Effect.   
+Abilities: You can inflict entities with the Wither Effect and can turn invisible.   
 Food: Villager Skulls.   
 Egg location: Swamps.   
 
 ## Water Dragon -  Draco Aqua
-Description: You breath and swim very fast underwater, but walk very slow on land.    
-Abilities: You push your enemies away when they get too close. You can spit boiling water to kill nearby mobs. You can change lava into obsidian.   
+Description: You breath and swim very fast underwater, but walk very slow on land. If you are caught in the rain you will also slow down.    
+Abilities: You push your enemies away when they get too close. If you're in water you can spit boiling water to kill nearby mobs. You can change lava into obsidian.   
 Food: Fish and Squid.    
 Egg location: Oceans and rivers.   
 
