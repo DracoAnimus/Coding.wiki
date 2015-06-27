@@ -15,3 +15,6 @@ Recipe: None.
 ### Villager Skull - FUTURE FEATURE
 Description: Drops when you kill a villager. This is also a food that some dragons can eat.  
 Recipe: None.  
+### Squid Meat - FUTURE FEATURE
+Description: Drops when you kill a squid. This is a food that some dragons can eat.  
+Recipe: None.  
