@@ -26,7 +26,7 @@ Egg location: Extreme Hills.
 ## Earth Dragon - Draco Terra
 Description: Big and look like earth and rock.   
 Abilities: Sound Wave - you have a sound wave that destroys nearby blocks and you can spit dust.  
-Foods: Vegetables.   
+Foods: Vegetables & Melons.   
 Egg location: Jungles.   
 
 ## Fire Dragon - Draco Ignis
