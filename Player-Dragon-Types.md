@@ -4,7 +4,7 @@ All of the dragons have the [Dragon Power](https://github.com/DracoAnimus/Coding
 
 Each dragon type has a corresponding staff as described [here](https://github.com/DracoAnimus/Coding/wiki/Weapons#dragon-staff---future). The staff is created when you put the corresponding dragon egg in the hoard.   
 
-Each dragon type can eat [Villager Heart](https://github.com/DracoAnimus/Coding/wiki/Items#villager-heart----future-feature) and at least on other food listed below. If you are a dragon and eat other foods, you will be poisoned. Although you can cure the poison by eating a Villager Heart.
+Each dragon type can eat [Villager Heart](https://github.com/DracoAnimus/Coding/wiki/Items#villager-heart----future-feature) and at least on other food listed below. If you are a dragon and eat other foods, you will be poisoned (except for golden apple and carrot). Although you can cure the poison by eating a Villager Heart.
 
 ## Silver Dragon - Draco Argentum
 Description: You are big and silver. You can start out as this dragon by default, if you set this in the configuration.   
