@@ -9,7 +9,7 @@ Each dragon type can eat Villager Hearts and at least on other food listed below
 ## Silver Dragon - Draco Argentum
 Description: You are big and silver. You can start out as this dragon by default, if you set this in the configuration.   
 Abilities: You can throw fireballs from the staff.   
-Food: TBD.   
+Foods: Rotten Flesh.   
 Egg location: Crafted from a villager heart and skull.
 
 In the Future: You are immune to poison and can deal poison damage and teleport.     
@@ -20,7 +20,7 @@ FUTURE DRAGONS BELOW:
 ## Eagle Dragon - Draco Aquila
 Description: You have sharp claws that you pick up and drop mobs with.    
 Abilities: You fly faster than normal. You have a sound wave that kills nearby mobs. You fly slower in rain and water and can't walk fast.   
-Foods: Pork & Beef.   
+Foods: Pork, Beef, & Spider Eye.   
 Egg location: Extreme Hills.   
 
 ## Earth Dragon - Draco Terra
