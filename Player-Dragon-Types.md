@@ -10,7 +10,7 @@ Each dragon type can eat [Villager Heart](https://github.com/DracoAnimus/Coding/
 Description: You are big and silver. You can start out as this dragon by default, if you set this in the configuration.   
 Abilities: You can throw fireballs from the staff.   
 Foods: Rotten Flesh.   
-Egg location: Crafted from a villager heart and skull.
+Egg location: Crafted from a villager heart and [skull](https://github.com/DracoAnimus/Coding/wiki/Items#villager-skull---future-feature).
 
 In the Future: You are immune to poison and can deal poison damage and teleport.     
 
@@ -50,7 +50,7 @@ Egg location: Roofed forest.
 ## Skeleton Dragon - Draco Mortem
 Description: The Death Dragon.   
 Abilities: You can inflict entities with the Wither Effect and can turn invisible and regenerate health.   
-Food: Villager Skulls.   
+Food: [Villager Skulls](https://github.com/DracoAnimus/Coding/wiki/Items#villager-skull---future-feature).   
 Egg location: Swamps.   
 
 ## Water Dragon -  Draco Aqua
