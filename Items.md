@@ -12,3 +12,6 @@ Recipe: None, except the Silver Dragon egg, which you can craft from a villager 
 ### Villager Heart  - FUTURE FEATURE
 Description: Drops when you kill a villager. This is a food that all dragons can eat.  
 Recipe: None.  
+### Villager Skull - FUTURE FEATURE
+Description: Drops when you kill a villager. This is also a food that some dragons can eat.  
+Recipe: None.  
