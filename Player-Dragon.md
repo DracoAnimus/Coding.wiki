@@ -35,8 +35,8 @@ In addition to the above powers, each [different dragon](https://github.com/Drac
 
 ## Dragon Food - FUTURE FEATURE
 All dragons can eat the [villager hearts](https://github.com/DracoAnimus/Coding/wiki/Items#villager-heart----future-feature) that drop when a villager is killed. In addition to that, each dragon type has at least one other food that they can eat. These are listed below:   
-* Eagle Dragon - pork and beef.  
-* Earth Dragon - carrots and potatoes.
+* Eagle Dragon - pork, beef, and spider eye.  
+* Earth Dragon - carrots, potatoes, and melon.
 * Fire Dragon - chicken.  
 * Gold Dragon - rotten flesh.   
 * Night Dragon - beef.  
