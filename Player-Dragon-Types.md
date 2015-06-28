@@ -25,7 +25,7 @@ Egg location: Extreme Hills.
 
 ## Earth Dragon - Draco Terra
 Description: Big and look like earth and rock.   
-Abilities: Sound Wave - you have a sound wave that destroys nearby blocks and you can spit dust.  
+Abilities: Sound Wave - you have a sound wave that destroys nearby blocks and you can spit dust to kill things.  
 Foods: Vegetables & Melons.   
 Egg location: Jungles.   
 
@@ -43,13 +43,13 @@ Egg location: In chests in the Baron's castle.
 
 ## Night Dragon - Draco Tenebrosus
 Description: Black as the night. At night, you turn invisible and you can teleport short distances, even through solid rock. In the daylight you are slow and clumsy.   
-Abilities: Night vision and teleportation.   
+Abilities: Night vision, teleportation, and the Wither effect.   
 Foods: Beef.   
 Egg location: Roofed forest.   
 
 ## Skeleton Dragon - Draco Mortem
 Description: The Death Dragon.   
-Abilities: You can inflict entities with the Wither Effect and can turn invisible and regenerate health.   
+Abilities: You can turn invisible, regenerate health, and find strongholds with the staff.   
 Food: [Villager Skulls](https://github.com/DracoAnimus/Coding/wiki/Items#villager-skull---future-feature).   
 Egg location: Swamps.   
 
