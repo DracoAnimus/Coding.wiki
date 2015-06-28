@@ -20,12 +20,16 @@ In addition to the above powers, each [different dragon](https://github.com/Drac
 * Night Vision - see in the dark
 * Pick up mobs - right click and hold to pick up a mob, release to drop it to its death :)
 * Poison - poison effect from a distance with the staff
+* Poison immunity - goes along with the poison effect
 * Pushing - entities will be pushed away when within 1 block
+* Slowness - in the light, on land, or when wet
 * Sound Wave - Two versions, one has a blast of sound that kills mobs in its path, the other destroys blocks
 * Spit Boiling water - kills mobs with boiling water, only the water dragon, which must be in the water for this to work
-* Swiftness - move fast on the ground
+* Spit dust - kills mobs with dirt
+* Swiftness - move fast on the ground or in the air
 * Teleporting - teleport with an ender pearl thrown from the staff
 * Teleport through walls - right click with the staff to teleport up to 30 feet in that direction
+* Turn lava to obsidian - water dragon can change lava to obsidian
 * Water Breathing - breath under water
 * Wither effect - poisons and kills entities   
 
