@@ -5,7 +5,7 @@ Description: FUTURE: Will have increased damage against dragons.
 Recipe: None. Only used by NPC's, but can be rarely found.  
 ![Dragon Slayer Sword](http://i.imgur.com/UB0Jl8m.png)
 ### Long Sword  
-Description: Sword carried by some village guards.  
+Description: Sword carried by the Baron.  
 Recipe: None. Only used by NPC's, but can be rarely found.  
 ### Dragon Staff - FUTURE FEATURE   
 Description: Used by the player to apply [magic powers](https://github.com/DracoAnimus/Coding/wiki/Player-Dragon#dragon-powers) only available as a dragon.   
