@@ -2,7 +2,7 @@
 ***
 ### Baron's Castle  
 Description: Each castle has a single Baron. He is well protected by his guards and difficult to kill.  
-Loot: Killing the Baron will give you TBD. There are also many chests in the castle with loot!  
+Loot: Besides the normal loot from a guard, you may get the Baron's long sword. There are also many chests in the castle with loot!  
 ### Guard Tower  
 Description: Tower in town & city biomes that usually has a guard or two on top.  
 Loot: There are a few chests in the tower with loot!  
