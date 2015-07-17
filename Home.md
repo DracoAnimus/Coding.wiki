@@ -15,3 +15,12 @@ In FUTURE RELEASES, there will be even more things to do. You may chose to remai
 ## Downloads
 ***
 [Draco Animus 1.7.10-0.2.0](http://www.curse.com/mc-mods/minecraft/229166-draco-animus-dragon-soul#t1:other-downloads)
+## Compatible Mods
+***
+We have done a bit of testing with other mods installed. We do recommend the following mods:
++ Enchiridion - If this mod is present, you will also receive an online wiki book similar to this wiki on how the Draco Animus mod works.
++ Haumcraft
++ Voxel Map
++ NEI (Not Enough Items)
++ Witchery
++ Chicken Shed
