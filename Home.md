@@ -11,7 +11,7 @@ In the next release, you select to start as a human (the default) or a dragon ba
    
 In the NEXT RELEASE, you will have many dragons to chose from. Each dragon will have unique [powers](https://github.com/DracoAnimus/Coding/wiki/Player-Dragon#dragon-powers) in addition to the extra power all dragons have. You will have a [Dragon Staff](https://github.com/DracoAnimus/Coding/wiki/Weapons#dragon-staff---future) that you can use like a sword, but it also has powers of its own. To become any of these new dragons, you will need to find the corresponding [Dragon Egg](https://github.com/DracoAnimus/Coding/wiki/Items#dragon-egg---future-feature) and put it in your hoard. When the egg is in the hoard, you get the staff for that dragon. You can use the staff as long as you keep the egg in the hoard.     
  
-In FUTURE RELEASES, there will be even more things to do. You may chose to remain a human and fight other players that are dragons. You will be able to get ransom (gold coins) from noblemen and fight the boss King.   
+In FUTURE RELEASES, there will be even more things to do. We will eventually have PVP support, so may fight other players that are dragons. You will be able to get ransom (gold coins) from noblemen and fight the boss King. In the next release, you will be able to create a dragon lair!   
 ## Downloads
 ***
 [Draco Animus 1.7.10-0.2.0](http://www.curse.com/mc-mods/minecraft/229166-draco-animus-dragon-soul#t1:other-downloads)
