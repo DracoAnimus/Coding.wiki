@@ -7,7 +7,7 @@ There is just one dragon type at the moment. Each dragon type will have a differ
 * Increased Attack - increases with the dragon level.   
 * Increased Speed - increases with the dragon level.   
    
-In addition to the above powers, each [different dragon](https://github.com/DracoAnimus/Coding/wiki/Player-Dragon-Types) will have some of the following powers. These powers are either present when you change to the dragon or can be applied with the [Dragon Staff](https://github.com/DracoAnimus/Coding/wiki/Weapons#dragon-staff---future) (FUTURE):   
+In addition to the above powers, each [different dragon](https://github.com/DracoAnimus/Coding/wiki/Player-Dragon-Types) will have some of the following powers. These powers are either present when you change to the dragon or can be applied with the [Dragon Staff](https://github.com/DracoAnimus/Coding/wiki/Weapons#dragon-staff---future):   
 * Damage Boost - increased attack damage   
 * Exploding Fireballs - shoots fireballs from the Dragon Staff   
 * Fireball - shoots fireballs from the Dragon Staff   
@@ -33,7 +33,7 @@ In addition to the above powers, each [different dragon](https://github.com/Drac
 * Water Breathing - breath under water
 * Wither effect - poisons and kills entities   
 
-## Dragon Food - FUTURE FEATURE
+## Dragon Food
 All dragons can eat the [villager hearts](https://github.com/DracoAnimus/Coding/wiki/Items#villager-heart----future-feature) that drop when a villager is killed. In addition to that, each dragon type has at least one other food that they can eat. These are listed below:   
 * Eagle Dragon - pork, beef, and spider eye.  
 * Earth Dragon - carrots, potatoes, and melon.
