@@ -14,7 +14,7 @@ You have many dragons to chose from. Each dragon has unique [powers](https://git
 In FUTURE RELEASES, there will be even more things to do. We will eventually have PVP support, so may fight other players that are dragons. You will be able to get ransom (gold coins) from noblemen and fight the boss King. In the next release, you will be able to create a dragon lair!   
 ## Downloads
 ***
-[Draco Animus 1.7.10-0.2.0](http://www.curse.com/mc-mods/minecraft/229166-draco-animus-dragon-soul#t1:other-downloads)
+[Draco Animus 1.7.10-0.3.0](http://minecraft.curseforge.com/mc-mods/229166-draco-animus-dragon-soul/files/2248058)
 ## Compatible Mods
 ***
 We have done a bit of testing with other mods installed. We do recommend the following mods:
