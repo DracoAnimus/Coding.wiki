@@ -1,7 +1,7 @@
 ## Dragon Powers
 There is just one dragon type at the moment. Each dragon type will have a different combination of the following powers:  
 * Flying - same as in creative mode   
-* Fireballs - Use the Dragon staff to throw fireballs.   
+* Fireballs - Use the Dragon Staff to throw fireballs.   
 * Fire and Lava immunity - you may see a small amount of damage, but it heals instantly.   
 * Increased Health - more hearts the higher the dragon level.   
 * Increased Attack - increases with the dragon level.   
