@@ -1,4 +1,4 @@
-There will eventually be lots of dragon types for the player to be, but currently just the Silver Dragon below.   
+There are eight different dragon types for the player to change into below.   
 
 All of the dragons have the [Dragon Power](https://github.com/DracoAnimus/Coding/wiki/Player-Dragon#dragon-powers) of flying and immunity from fire and lave unless otherwise mentioned below. They are also all more powerful than a human too. Otherwise, they are all unique, which is why they are described below :)
 
