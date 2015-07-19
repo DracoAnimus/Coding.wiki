@@ -18,7 +18,7 @@ In FUTURE RELEASES, there will be even more things to do. We will eventually hav
 ## Compatible Mods
 ***
 We have done a bit of testing with other mods installed. We do recommend the following mods:
-+ Enchiridion - If this mod is present, you will also receive an online wiki book similar to this wiki on how the Draco Animus mod works.
++ Enchiridion - If this mod is present, you will also receive an online wiki book similar to this wiki on how the Draco Animus mod works (coming soon).
 + Thaumcraft
 + Voxel Map
 + NEI (Not Enough Items)
