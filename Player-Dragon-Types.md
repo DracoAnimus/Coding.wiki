@@ -53,9 +53,3 @@ Description: You breath and swim very fast underwater, but walk very slow on lan
 Abilities: You push your enemies away when they get too close. If you're in water you can spit boiling water to kill nearby mobs. You can change lava into obsidian.   
 Food: Fish and [Squid Meat](https://github.com/DracoAnimus/Coding/wiki/Items#squid-meat---future-feature).    
 Egg location: Oceans and rivers.   
-
-## FUTURE Dragon - Draco FUTURE 
-Description: FUTURE.   
-Abilities: FUTURE.   
-Foods: FUTURE.   
-Egg location: FUTURE.   
