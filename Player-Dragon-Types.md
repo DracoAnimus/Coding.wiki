@@ -8,15 +8,10 @@ Each dragon type can eat [Villager Heart](https://github.com/DracoAnimus/Coding/
 
 ## Silver Dragon - Draco Argentum
 Description: You are big and silver. You can start out as this dragon by default, if you set this in the configuration.   
-Abilities: You can throw fireballs from the staff.   
+Abilities: You can throw fireballs from the staff. You are immune to poison and can deal poison damage and teleport.   
 Foods: Rotten Flesh.   
 Egg location: Crafted from a villager heart and [skull](https://github.com/DracoAnimus/Coding/wiki/Items#villager-skull---future-feature).
-
-In the Future: You are immune to poison and can deal poison damage and teleport.     
-
-FUTURE DRAGONS BELOW:
-***
-
+    
 ## Eagle Dragon - Draco Aquila
 Description: You have sharp claws that you pick up and drop mobs with.    
 Abilities: You fly faster than normal. You have a sound wave that kills nearby mobs. You fly slower in rain and water and can't walk fast.   
