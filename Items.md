@@ -9,7 +9,7 @@ Recipe: None.
 ### Dragon Egg
 Description: You will find these in various locations, similar to how you would find a pumpkin (but only one by itself in this case). There are different types for each dragon type.   
 Recipe: None, except the Silver Dragon egg, which you can craft from a villager skull and heart.   
-### Villager Heart  - FUTURE FEATURE
+### Villager Heart
 Description: Drops when you kill a villager. This is a food that all dragons can eat.  
 Recipe: None.  
 ### Villager Skull
