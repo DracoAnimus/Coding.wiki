@@ -1,5 +1,5 @@
 ## Dragon Powers
-There is just one dragon type at the moment. Each dragon type will have a different combination of the following powers:  
+Each dragon type has a different combination of the following powers:  
 * Flying - same as in creative mode   
 * Fireballs - Use the Dragon Staff to throw fireballs.   
 * Fire and Lava immunity - you may see a small amount of damage, but it heals instantly.   
