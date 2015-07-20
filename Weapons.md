@@ -9,7 +9,7 @@ Description: Sword carried by the [Baron](https://github.com/DracoAnimus/Coding/
 Recipe: None. Only used by NPC's, but can be rarely found.  
 ### Dragon Staff   
 Description: Used by the player to apply [magic powers](https://github.com/DracoAnimus/Coding/wiki/Player-Dragon#dragon-powers) only available as a dragon.   
-Use: To change the staff's magic power: Press shift (sneak) and right click mouse (use) button. To use a magic power right click mouse (use) button.   
+Use: To change the staff's magic power: Press the Alt key and right click mouse (use) button. To use a magic power right click mouse (use) button.   
 Recipe: None. You must find or craft a [dragon egg](https://github.com/DracoAnimus/Coding/wiki/Items#dragon-egg---future-feature) and place it in the [hoard](https://github.com/DracoAnimus/Coding/wiki/Blocks#hoard). When you close the hoard, the staff will appear.   
 ## Bows
 ***
