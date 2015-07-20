@@ -4,6 +4,8 @@ All of the dragons have the [Dragon Power](https://github.com/DracoAnimus/Coding
 
 Each dragon type has a corresponding staff as described [here](https://github.com/DracoAnimus/Coding/wiki/Weapons#dragon-staff---future). The staff is created when you put the corresponding [dragon egg](https://github.com/DracoAnimus/Coding/wiki/Items#dragon-egg---future-feature) in the hoard.   
 
+You change to each dragon using its staff. Hold the staff and press Alt and right click the mouse until you have selected the "change form" staff power. Then just right click to change to human and right click again to change to the unique dragon type for the staff.
+
 Each dragon type can eat a [Villager Heart](https://github.com/DracoAnimus/Coding/wiki/Items#villager-heart----future-feature) and at least on other food listed below. If you are a dragon and eat other foods, you will be poisoned (except for golden apple and carrot). Although you can cure the poison by eating a Villager Heart.
 
 ## Silver Dragon - Draco Argentum
