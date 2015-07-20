@@ -7,7 +7,7 @@ Each dragon type has a different combination of the following powers:
 * Increased Attack - increases with the dragon level.   
 * Increased Speed - increases with the dragon level.   
    
-In addition to the above powers, each [different dragon](https://github.com/DracoAnimus/Coding/wiki/Player-Dragon-Types) will have some of the following powers. These powers are either present when you change to the dragon or can be applied with the [Dragon Staff](https://github.com/DracoAnimus/Coding/wiki/Weapons#dragon-staff---future):   
+In addition to the above powers, each [different dragon](https://github.com/DracoAnimus/Coding/wiki/Player-Dragon-Types) has some of the following powers. These powers are either present when you change to the dragon or can be applied with the [Dragon Staff](https://github.com/DracoAnimus/Coding/wiki/Weapons#dragon-staff---future):   
 * Damage Boost - increased attack damage   
 * Exploding Fireballs - shoots fireballs from the Dragon Staff   
 * Fireball - shoots fireballs from the Dragon Staff   
