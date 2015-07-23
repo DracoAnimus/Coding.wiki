@@ -14,7 +14,7 @@ You have many dragons to chose from. Each dragon has unique [powers](https://git
 In FUTURE RELEASES, there will be even more things to do. We will eventually have PVP support, so may fight other players that are dragons. You will be able to get ransom (gold coins) from noblemen and fight the boss King. In the next release, you will be able to create a dragon lair!   
 ## Downloads
 ***
-[Draco Animus 1.7.10-0.3.0](http://minecraft.curseforge.com/mc-mods/229166-draco-animus-dragon-soul/files/2248058)
+[Draco Animus 1.7.10-0.3.1](http://www.curse.com/mc-mods/minecraft/229166-draco-animus-dragon-soul#t1:other-downloads)
 ## Compatible Mods
 ***
 We have done a bit of testing with other mods installed. We do recommend the following mods:
@@ -24,3 +24,9 @@ We have done a bit of testing with other mods installed. We do recommend the fol
 + NEI (Not Enough Items)
 + Witchery
 + Chicken Shed
+
+## Troubleshooting
+If your game crashes or something does not work, please follow these steps:  
+1. Find the Minecraft log file
+If you use the standard Minecraft launcher, the interesting logfile is .minecraft/logs/fml-client-latest.txt. ([How to find the .minecraft folder](http://minecraft.gamepedia.com/.minecraft)). In case you have a server, the interesting log file should be logs/fml-server-latest.txt. If you use another launcher, it might have a function to easily upload or locate log files.  
+2. Make a post in the Minecraft Forum [thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2331466-w-i-p-draco-animus-minecraft-through-a-dragons), describe the problem and either include the log within a spoiler or a Pastebin of it. Alternatively create an issue on [GitHub](https://github.com/DracoAnimus/Coding/issues).
